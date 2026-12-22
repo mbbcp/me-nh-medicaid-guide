@@ -1,0 +1,100 @@
+{
+  "verifiedOn": "2026-12-22",
+  "year": 2026,
+  "federal": {
+    "mmnaMin": 2705,
+    "mmnaMinEffective": "July 1, 2026",
+    "mmnaMax": 4066.5,
+    "csraFederalMin": 32532,
+    "csraFederalMax": 162660,
+    "sources": [
+      {
+        "label": "CMS informational bulletin: 2026 SSI and spousal impoverishment standards (Apr 27, 2026; July 1 update)",
+        "url": "https://www.medicaid.gov/federal-policy-guidance/downloads/cib04272026.pdf"
+      }
+    ]
+  },
+  "ME": {
+    "name": "Maine",
+    "program": "MaineCare",
+    "agency": "Maine DHHS Office for Family Independence (OFI)",
+    "individualBaseAssetLimit": 2000,
+    "individualSavingsExclusion": 8000,
+    "coupleBaseAssetLimit": 3000,
+    "coupleSavingsExclusion": 12000,
+    "incomeCap": 2982,
+    "incomeRule": "medically-needy",
+    "medicallyNeedyPIL1": 315,
+    "medicallyNeedyPIL2": 341,
+    "csraModel": "ceiling",
+    "csraMax": 162660,
+    "csraMin": null,
+    "mmnaMin": 2705,
+    "mmnaMax": 4066.5,
+    "personalNeedsAllowance": 40,
+    "penaltyDivisorMonthly": 13339,
+    "homeEquityLimit": 750000,
+    "lookbackMonths": 60,
+    "medianSemiPrivateMonthly": 13976,
+    "medianPrivateMonthly": 14904,
+    "sources": [
+      {
+        "label": "MaineCare Eligibility Manual, 10-144 C.M.R. ch. 332 (Maine Secretary of State)",
+        "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/144c332-2026-208-AMD.docx"
+      },
+      {
+        "label": "Brevy Care, Maine Medicaid Nursing Home Coverage 2026 (secondary summary of MaineCare 2026 guidelines; verified Dec 8, 2026)",
+        "url": "https://brevy.com/medicaid/maine/long-term-care-nursing-home"
+      },
+      {
+        "label": "CareScout 2025 Cost of Care Survey, Maine",
+        "url": "https://www.lilisity.com/costs/maine/"
+      }
+    ]
+  },
+  "NH": {
+    "name": "New Hampshire",
+    "program": "New Hampshire Medicaid",
+    "agency": "NH DHHS",
+    "individualBaseAssetLimit": 2500,
+    "individualDisregardUpTo": 7500,
+    "coupleBaseAssetLimit": 4000,
+    "incomeCap": 2982,
+    "incomeRule": "both",
+    "csraModel": "half",
+    "csraMin": 32532,
+    "csraMax": 162660,
+    "mmnaMin": 2705,
+    "mmnaShelterAllowance": 812,
+    "mmnaMax": 4067,
+    "personalNeedsAllowance": 93,
+    "penaltyDivisorDaily": 423.82,
+    "penaltyDivisorMonthly": 12892.6,
+    "homeEquityLimit": 752000,
+    "lookbackMonths": 60,
+    "medianSemiPrivateMonthly": 12243,
+    "medianPrivateMonthly": 13444,
+    "sources": [
+      {
+        "label": "NH DHHS State Release SR 26-01 (January 2026 standards)",
+        "url": "https://www.dhhs.nh.gov/sr_htm/html/sr_26-01_dated_01_26.htm"
+      },
+      {
+        "label": "NH DHHS Medical Assistance Manual 419.03, Determining the Protected Resource Amount",
+        "url": "https://www.dhhs.nh.gov/mam_htm/html/419_03_determining_the_protected_resource_amount_mam.htm"
+      },
+      {
+        "label": "Brevy Care, New Hampshire Medicaid Long-Term Care & CFI Waiver (2026)",
+        "url": "https://brevy.com/medicaid/new-hampshire/long-term-care"
+      },
+      {
+        "label": "NH DHHS Policy Release 26-20, Nursing Facility Appendix A rates (July 2026), as reported by Clear Money Guide",
+        "url": "https://clearmoneyguide.com/medicaid-penalty-divisor-new-hampshire/"
+      },
+      {
+        "label": "CareScout 2025 Cost of Care Survey, New Hampshire",
+        "url": "https://fundingdependency.com/resources/cost-of-care/new-hampshire/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+# Northern New England Medicaid Guide
+
+> Independent educational resource explaining emergency nursing home Medicaid planning for families in Maine and New Hampshire: MaineCare and NH Medicaid asset rules, spousal protections, the 60-month look-back, nursing home costs, and how to find a qualified elder-law attorney or licensed specialist. Not a law firm, not legal advice, not an insurance solicitation, and not affiliated with MaineCare or NH DHHS. Figures last checked 2026-12-22.
+
+## Key 2026 figures
+
+- Maine single applicant asset limit: $2,000 base plus up to $8,000 excluded savings.
+- Maine community spouse: at-home spouse keeps countable assets up to $162,660 (ceiling; no minimum stated).
+- New Hampshire single applicant resource limit: $2,500, with $2,500 to $7,500 disregarded for nursing home applicants 18+.
+- New Hampshire community spouse protected resource amount: greater of half the countable resources or $32,532, up to $162,660.
+- Nursing home income standard: $2,982/month in both states. Maine has a medically needy spend-down; New Hampshire has a medically needy route above the cap, so a Miller Trust is generally not required.
+- Community spouse monthly maintenance needs standard: $2,705 (from July 1, 2026) up to about $4,066.50-$4,067.
+- Penalty divisors (2026): Maine $13,339/month; New Hampshire $423.82/day (about $12,892.60/month).
+- Look-back period: 60 months in both states.
+- Median semi-private nursing home cost (CareScout 2025): Maine $13,976/month; New Hampshire $12,243/month.
+
+## Pages
+
+- [What to do when a spouse or parent enters a nursing home in Maine or New Hampshire](https://me-nh-medicaid-guide.pages.dev/): What to do when a spouse or parent enters a nursing home in Maine or New Hampshire. Plain-English MaineCare and NH Medicaid rules, a 72-hour checklist, and a spend-down estimator.
+- [Maine Medicaid (MaineCare) nursing home planning: 2026 guide](https://me-nh-medicaid-guide.pages.dev/maine-medicaid-planning/): 2026 MaineCare nursing home rules explained: $2,000 asset limit plus $8,000 savings exclusion, $162,660 community spouse allowance, 60-month look-back, and Maine nursing home costs.
+- [New Hampshire Medicaid nursing home planning: 2026 guide](https://me-nh-medicaid-guide.pages.dev/new-hampshire-medicaid-planning/): 2026 New Hampshire Medicaid nursing home rules: $2,500 asset limit with disregard to $7,500, CSRA $32,532 to $162,660, income cap and medically needy route, penalty divisor, and NH costs.
+- [Emergency nursing home checklist: the first 72 hours](https://me-nh-medicaid-guide.pages.dev/emergency-nursing-home-checklist/): A calm, step-by-step 72-hour checklist for Maine and New Hampshire families facing a hospital discharge to a nursing home, including what not to sign or spend down before getting advice.
+- [Married couple asset protection when one spouse needs nursing home care](https://me-nh-medicaid-guide.pages.dev/married-couple-asset-protection/): How community spouse protections work when one spouse enters a nursing home in Maine or New Hampshire: CSRA, income allowances, snapshot dates, and how Medicaid-compliant annuities work.
+- [Crisis planning for a single nursing home applicant](https://me-nh-medicaid-guide.pages.dev/single-applicant-crisis-planning/): Plain-English guide for families of a single, widowed, or divorced parent entering a nursing home in Maine or New Hampshire: asset limits, exempt assets, look-back, and the half-a-loaf concept.
+- [How to find a qualified Medicaid planner in Maine or New Hampshire](https://me-nh-medicaid-guide.pages.dev/how-to-find-a-medicaid-planner/): A transparent guide to vetting elder-law attorneys and licensed Medicaid annuity specialists in Maine and New Hampshire, with license lookups, questions to ask, and red flags.
+- [Maine & NH Medicaid spend-down and penalty period estimator](https://me-nh-medicaid-guide.pages.dev/spend-down-calculator/): Free client-side estimator for Maine and New Hampshire nursing home Medicaid: illustrative community spouse protected amount, excess countable assets, income standard check, and gift penalty estimate.
+- [Ask to be connected with a qualified professional](https://me-nh-medicaid-guide.pages.dev/contact/): Send a short, no-obligation request to be connected with an independent elder-law attorney or licensed specialist who works with Maine and New Hampshire nursing home Medicaid families.
+- [Disclaimer and privacy](https://me-nh-medicaid-guide.pages.dev/disclaimer/): Educational disclaimer and privacy information for Northern New England Medicaid Guide: not a law firm, not legal advice, not insurance solicitation, independent of MaineCare and NH DHHS.
+
+## Optional
+
+- [Disclaimer and privacy](https://me-nh-medicaid-guide.pages.dev/disclaimer/)

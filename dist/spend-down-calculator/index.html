@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maine &amp; NH Medicaid Spend-Down and Penalty Period Estimator (2026)</title>
+<meta name="description" content="Free client-side estimator for Maine and New Hampshire nursing home Medicaid: illustrative community spouse protected amount, excess countable assets, income standard check, and gift penalty estimate.">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<link rel="canonical" href="https://me-nh-medicaid-guide.pages.dev/spend-down-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Northern New England Medicaid Guide">
+<meta property="og:title" content="Maine &amp; NH Medicaid Spend-Down and Penalty Period Estimator (2026)">
+<meta property="og:description" content="Free client-side estimator for Maine and New Hampshire nursing home Medicaid: illustrative community spouse protected amount, excess countable assets, income standard check, and gift penalty estimate.">
+<meta property="og:url" content="https://me-nh-medicaid-guide.pages.dev/spend-down-calculator/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Maine &amp; NH Medicaid Spend-Down and Penalty Period Estimator (2026)">
+<meta name="twitter:description" content="Free client-side estimator for Maine and New Hampshire nursing home Medicaid: illustrative community spouse protected amount, excess countable assets, income standard check, and gift penalty estimate.">
+<meta name="theme-color" content="#1f4e5f">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/styles.css">
+<script>window.NNEMG_ROOT="../";</script>
+<script src="../assets/calculator.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Maine & NH Medicaid spend-down and penalty period estimator","description":"Free client-side estimator for Maine and New Hampshire nursing home Medicaid: illustrative community spouse protected amount, excess countable assets, income standard check, and gift penalty estimate.","url":"https://me-nh-medicaid-guide.pages.dev/spend-down-calculator/","mainEntityOfPage":"https://me-nh-medicaid-guide.pages.dev/spend-down-calculator/","inLanguage":"en-US","dateModified":"2026-12-22","author":{"@id":"https://me-nh-medicaid-guide.pages.dev/#organization"},"publisher":{"@id":"https://me-nh-medicaid-guide.pages.dev/#organization"},"about":["Medicaid nursing home planning","Maine","New Hampshire"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://me-nh-medicaid-guide.pages.dev/"},{"@type":"ListItem","position":2,"name":"Estimator","item":"https://me-nh-medicaid-guide.pages.dev/spend-down-calculator/"}]},{"@type":"Organization","@id":"https://me-nh-medicaid-guide.pages.dev/#organization","name":"Northern New England Medicaid Guide","url":"https://me-nh-medicaid-guide.pages.dev/","description":"Independent educational resource on emergency nursing home Medicaid planning in Maine and New Hampshire.","areaServed":[{"@type":"State","name":"Maine"},{"@type":"State","name":"New Hampshire"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this Medicaid spend-down calculator accurate for my situation?","acceptedAnswer":{"@type":"Answer","text":"It is an educational estimate based on 2026 published Maine and New Hampshire figures. It does not account for every exempt asset, the snapshot date, income allocation, or agency decisions. Use it to prepare questions for a qualified elder-law attorney."}},{"@type":"Question","name":"What are countable assets?","acceptedAnswer":{"@type":"Answer","text":"Generally cash, bank accounts, investments, and other resources that Medicaid counts. The primary home (within equity limits), one vehicle, household goods, and certain burial arrangements are often exempt."}},{"@type":"Question","name":"Is my information saved?","acceptedAnswer":{"@type":"Answer","text":"No. The estimator runs entirely in your browser. Nothing you enter is sent to a server or stored."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header"><div class="wrap header-row">
+<a class="brand" href="../"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#1f4e5f"/><path d="M8 20 L13 9 L17 17 L20 12 L23 20" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></svg><span>Northern New England Medicaid Guide</span></a>
+<nav aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../maine-medicaid-planning/">Maine guide</a></li><li><a href="../new-hampshire-medicaid-planning/">NH guide</a></li><li><a href="../emergency-nursing-home-checklist/">72-hour checklist</a></li><li><a href="../married-couple-asset-protection/">Married couples</a></li><li><a href="../single-applicant-crisis-planning/">Single applicants</a></li><li><a href="../how-to-find-a-medicaid-planner/">Find a planner</a></li><li><a href="../spend-down-calculator/" aria-current="page">Estimator</a></li><li><a href="../contact/">Contact</a></li></ul></nav>
+</div></header>
+<div class="notice-bar"><div class="wrap"><p>Independent educational resource for Maine &amp; New Hampshire families. Not a law firm, not legal advice, and not affiliated with MaineCare or NH DHHS.</p></div></div>
+<main id="main"><div class="wrap">
+
+<p class="eyebrow">Free estimator &middot; runs in your browser</p>
+<h1>Maine &amp; NH Medicaid spend-down and penalty period estimator</h1>
+<p class="lede">Enter a few rough numbers to see an illustrative picture of what may be protected and what excess countable assets a family might need to plan around. Nothing you enter leaves your device.</p>
+<p class="meta">Figures last checked December 22, 2026. Standards change, often each January or July; confirm current amounts with the state agency or a qualified elder-law attorney.</p>
+
+<form class="calc" id="calc-form" novalidate>
+<div class="grid grid-2">
+<div class="field"><label for="c-state">State</label><select id="c-state" name="state"><option value="ME">Maine (MaineCare)</option><option value="NH">New Hampshire</option></select></div>
+<div class="field"><label for="c-marital">Marital status of the person needing care</label><select id="c-marital" name="marital"><option value="married">Married, spouse living at home</option><option value="single">Single, widowed, or divorced</option></select></div>
+</div>
+<div class="grid grid-2">
+<div class="field"><label for="c-assets">Approximate countable assets ($)</label><input id="c-assets" name="assets" inputmode="decimal" placeholder="e.g. 150000"><p class="hint">For married couples, include both spouses' countable assets. Leave out the home, one vehicle, and household goods.</p></div>
+<div class="field"><label for="c-income">Approximate monthly income of the person needing care ($)</label><input id="c-income" name="income" inputmode="decimal" placeholder="e.g. 2400"></div>
+</div>
+<div class="field"><label for="c-gifts">Optional: gifts or transfers in the last 60 months ($)</label><input id="c-gifts" name="gifts" inputmode="decimal" placeholder="e.g. 0"><p class="hint">Used only to illustrate a possible penalty period.</p></div>
+<button class="btn btn-primary" type="submit">Calculate estimate</button>
+</form>
+<div class="results" id="calc-results" role="region" aria-live="polite" aria-label="Estimate results" hidden></div>
+<noscript><p class="callout">The estimator needs JavaScript. You can still read the figures on our <a href="../maine-medicaid-planning/">Maine</a> and <a href="../new-hampshire-medicaid-planning/">New Hampshire</a> guides.</p></noscript>
+
+<h2>How the estimate works</h2>
+<ul>
+<li><strong>Maine, married:</strong> the at-home spouse may keep countable assets up to $162,660 (2026 ceiling). The estimate also assumes the nursing home spouse may keep about $2,000.</li>
+<li><strong>New Hampshire, married:</strong> the protected amount is half the countable assets, but not less than $32,532 and not more than $162,660. The estimate also assumes the nursing home spouse may keep about $2,500.</li>
+<li><strong>Maine, single:</strong> allowance of up to $10,000 ($2,000 base plus up to $8,000 excluded savings).</li>
+<li><strong>New Hampshire, single:</strong> allowance of up to $7,500 ($2,500 limit with disregard up to $7,500).</li>
+<li><strong>Income:</strong> compared with the $2,982 monthly nursing home income standard.</li>
+<li><strong>Penalty:</strong> gifts divided by the 2026 divisor ($13,339/month in Maine; about $12,892.60/month in New Hampshire).</li>
+</ul>
+<div class="disclaimer-box">This estimator provides general educational information only. It is not an eligibility determination, legal advice, or a recommendation to buy any financial product. Medicaid eligibility is decided by the state agency.</div>
+<section class="faq" aria-labelledby="faq-title"><h2 id="faq-title">Frequently asked questions</h2><details><summary>Is this Medicaid spend-down calculator accurate for my situation?</summary><p>It is an educational estimate based on 2026 published Maine and New Hampshire figures. It does not account for every exempt asset, the snapshot date, income allocation, or agency decisions. Use it to prepare questions for a qualified elder-law attorney.</p></details>
+<details><summary>What are countable assets?</summary><p>Generally cash, bank accounts, investments, and other resources that Medicaid counts. The primary home (within equity limits), one vehicle, household goods, and certain burial arrangements are often exempt.</p></details>
+<details><summary>Is my information saved?</summary><p>No. The estimator runs entirely in your browser. Nothing you enter is sent to a server or stored.</p></details></section>
+
+</div></main>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-grid">
+<div><h2>Northern New England Medicaid Guide</h2><p>Plain-English information for families facing a nursing home admission in Maine or New Hampshire.</p></div>
+<div><h2>State guides</h2><ul><li><a href="../maine-medicaid-planning/">Maine (MaineCare)</a></li><li><a href="../new-hampshire-medicaid-planning/">New Hampshire</a></li><li><a href="../spend-down-calculator/">Spend-down estimator</a></li></ul></div>
+<div><h2>Planning guides</h2><ul><li><a href="../emergency-nursing-home-checklist/">72-hour checklist</a></li><li><a href="../married-couple-asset-protection/">Married couples</a></li><li><a href="../single-applicant-crisis-planning/">Single applicants</a></li><li><a href="../how-to-find-a-medicaid-planner/">Find a planner</a></li><li><a href="../contact/">Contact</a></li><li><a href="../disclaimer/">Disclaimer &amp; privacy</a></li></ul></div>
+</div>
+<div class="footer-disclaimer">
+<p><strong>Disclaimer:</strong> Northern New England Medicaid Guide is an independent educational resource. It is not a law firm and does not provide legal, tax, or financial advice. It does not sell, recommend, or solicit insurance or annuity products. It is not affiliated with or endorsed by MaineCare, the Maine Department of Health and Human Services, the New Hampshire Department of Health and Human Services, or any government agency. Information may change; verify with the state agency or a qualified elder-law attorney licensed in your state. If you submit an inquiry, your details may be shared, with your consent, with an independent professional. <a href="../disclaimer/">Full disclaimer &amp; privacy</a>.</p>
+<p>&copy; 2026 Northern New England Medicaid Guide. Figures last checked 2026-12-22.</p>
+</div>
+</div></footer>
+</body>
+</html>
