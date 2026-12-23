@@ -1,102 +1,137 @@
+import { F, VERIFIED, VERIFIED_LABEL, faqHtml, allSourcesHtml, leadForm, link, DISCLAIMER_SHORT } from "./common.mjs";
 
-import { VERIFIED, faqHtml, formBlock } from "./common.mjs";
+export const CHECKLISTS = {
+  ME: {
+    title: F.ME.leadMagnetTitle,
+    items: [
+      "Do not sign the nursing home admission agreement as the \"responsible party\" or give away money or property before getting advice from a Maine elder-law attorney.",
+      "Write down the date of the hospital admission and the date nursing home care began; Maine looks at assets and transfers over the 60 months before a long-term care application.",
+      "List every asset of the applicant and spouse: bank and savings accounts, IRAs and retirement accounts, investments, real estate, vehicles, life insurance, and annuities.",
+      "Remember Maine's single-applicant limit: $2,000 base plus up to $8,000 of excluded savings (IRAs count as savings).",
+      "If married, note Maine's community spouse asset allowance: the at-home spouse keeps countable assets up to $162,660 (2026).",
+      "Check income against the $2,982 monthly nursing facility limit; ask about MaineCare's medically needy spend-down if income is higher.",
+      "Ask the facility about Medicare skilled-nursing coverage, which can cover part of the first days after a qualifying hospital stay.",
+      "Gather documents: ID, Medicare and insurance cards, power of attorney, bank and retirement statements, deeds, and records of any gifts in the last 5 years.",
+      "Before buying any annuity, confirm it meets Maine's rules, including naming the State of Maine as remainder beneficiary in the required position.",
+      "Apply for long-term care MaineCare through Maine DHHS Office for Family Independence, and ask about a resource assessment for married couples.",
+      "Contact a Maine elder-law attorney or your local Area Agency on Aging for free or low-cost guidance."
+    ]
+  },
+  NH: {
+    title: F.NH.leadMagnetTitle,
+    items: [
+      "Do not sign as the \"responsible party\" or transfer money, a house, or a car before speaking with a New Hampshire elder-law attorney.",
+      "Record the date nursing home care began; New Hampshire reviews transfers made in the 60 months before a long-term care application.",
+      "List all resources of both spouses, including IRAs, which New Hampshire counts after deducting any early-withdrawal penalty.",
+      "Remember the single-applicant limit: $2,500, with resources between $2,500 and $7,500 disregarded for nursing facility applicants age 18 or older.",
+      "If married, estimate the protected resource amount: the greatest of half the couple's countable resources or $32,532, up to $162,660 (2026).",
+      "Check income against the $2,982 monthly cap; New Hampshire has a medically needy route above the cap, so a Miller Trust is generally not required.",
+      "Estimate any penalty: divide gifts by $423.82 a day (about $12,892.60 a month) to estimate days of ineligibility.",
+      "Ask about Medicare skilled-nursing coverage after a qualifying hospital stay.",
+      "Gather documents: ID, Medicare and insurance cards, power of attorney, statements, deeds, and records of gifts in the last 5 years.",
+      "Before buying an annuity, confirm the State of New Hampshire is named as beneficiary in the position NH rules require.",
+      "Apply through NH DHHS, and ask about ServiceLink or an elder-law attorney for guidance."
+    ]
+  },
+  VT: {
+    title: F.VT.leadMagnetTitle,
+    items: [
+      "Do not sign as the \"responsible party\" or give away assets before speaking with a Vermont elder-law attorney.",
+      "Record the date long-term care began; Vermont reviews transfers in the 60 months before a long-term care application.",
+      "List all resources of both spouses, including IRAs and pensions, and note whether any retirement fund is paying out over life expectancy.",
+      "Remember Vermont's $2,000 resource maximum for a long-term care Medicaid applicant.",
+      "If married, note Vermont's 2026 community spouse resource allocation maximum of $162,660; Vermont deducts the greatest of that maximum, a fair-hearing amount, or a court-ordered amount.",
+      "Check income against the $2,982 monthly institutional income standard, and ask about the medically needy route.",
+      "Estimate any penalty: divide gifts by $12,535.13 a month ($417.84 a day).",
+      "Ask about Medicare skilled-nursing coverage after a qualifying hospital stay.",
+      "Gather documents: ID, Medicare and insurance cards, power of attorney, federal tax returns for the last 5 years, statements, deeds, and records of gifts.",
+      "Before buying an annuity, confirm Vermont Medicaid is named remainder beneficiary in the required position.",
+      "Contact Vermont Long Term Care Customer Service or an elder-law attorney; authorized representative forms are available if someone is helping with the application."
+    ]
+  }
+};
 
-const calcFaqs = [
-  { q: "Is this Medicaid spend-down calculator accurate for my situation?", a: "It is an educational estimate based on 2026 published Maine and New Hampshire figures. It does not account for every exempt asset, the snapshot date, income allocation, or agency decisions. Use it to prepare questions for a qualified elder-law attorney." },
-  { q: "What are countable assets?", a: "Generally cash, bank accounts, investments, and other resources that Medicaid counts. The primary home (within equity limits), one vehicle, household goods, and certain burial arrangements are often exempt." },
-  { q: "Is my information saved?", a: "No. The estimator runs entirely in your browser. Nothing you enter is sent to a server or stored." }
+const checklistFaqs = [
+  { q: "What should a family do in the first 72 hours of a nursing home admission?", a: "Avoid signing as the financially responsible party or giving away assets, write down key dates, list all assets and income of both spouses, gather financial and legal documents, ask about Medicare skilled-nursing coverage, and contact an elder-law attorney licensed in the state before moving money or property." },
+  { q: "Are the state checklists free?", a: "Yes. Each 2026 state checklist summary is free and appears on screen right after you submit the short request form." },
+  { q: "Will someone contact me if I request a checklist?", a: "Only if you check the optional box asking for a free introduction to a licensed state elder-law attorney or specialist. Otherwise your details are not shared with any professional." }
 ];
 
-export const calculator = {
-  path: "/spend-down-calculator/",
-  nav: "Estimator",
-  title: "Maine & NH Medicaid Spend-Down and Penalty Period Estimator (2026)",
-  description: "Free client-side estimator for Maine and New Hampshire nursing home Medicaid: illustrative community spouse protected amount, excess countable assets, income standard check, and gift penalty estimate.",
-  h1: "Maine & NH Medicaid spend-down and penalty period estimator",
-  scripts: ["assets/calculator.js"],
-  faqs: calcFaqs,
+export const checklistHub = {
+  path: "/crisis-checklist/",
+  nav: "Free checklists",
+  title: "Free 2026 Nursing Home Medicaid Crisis Checklists: Maine, New Hampshire & Vermont",
+  description: "Request a free 2026 nursing home Medicaid checklist for Maine, New Hampshire, or Vermont, with optional free introduction to a licensed state specialist.",
+  h1: "Free 2026 nursing home Medicaid crisis checklists by state",
+  faqs: checklistFaqs,
   body: (p) => `
-<p class="eyebrow">Free estimator &middot; runs in your browser</p>
-<h1>Maine &amp; NH Medicaid spend-down and penalty period estimator</h1>
-<p class="lede">Enter a few rough numbers to see an illustrative picture of what may be protected and what excess countable assets a family might need to plan around. Nothing you enter leaves your device.</p>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="${link(p, "/")}">Home</a> &rsaquo; <span>Free checklists</span></nav>
+<section class="hero">
+<p class="eyebrow">Free lead magnets &middot; 2026</p>
+<h1>Free 2026 nursing home Medicaid crisis checklists by state</h1>
+<p class="answer"><strong>Short answer:</strong> Choose Maine, New Hampshire, or Vermont to get that state's free 2026 nursing home and spend-down checklist summary, shown on screen right after you submit. You can also optionally ask for a free introduction to a licensed specialist in that state.</p>
 <p class="meta">${VERIFIED}</p>
-
-<form class="calc" id="calc-form" novalidate>
-<div class="grid grid-2">
-<div class="field"><label for="c-state">State</label><select id="c-state" name="state"><option value="ME">Maine (MaineCare)</option><option value="NH">New Hampshire</option></select></div>
-<div class="field"><label for="c-marital">Marital status of the person needing care</label><select id="c-marital" name="marital"><option value="married">Married, spouse living at home</option><option value="single">Single, widowed, or divorced</option></select></div>
+</section>
+<div class="grid grid-3">
+${["ME", "NH", "VT"].map((c) => `<article class="card"><h2 style="font-size:1.25rem">${CHECKLISTS[c].title}</h2><p>First steps, documents to gather, and 2026 ${F[c].name} figures.</p><p><a class="btn btn-secondary" href="#checklist-${F[c].slug}">Request the ${F[c].name} checklist</a></p><p><a href="${link(p, "/" + F[c].slug + "/")}">Read the ${F[c].name} guide</a></p></article>`).join("\n")}
 </div>
-<div class="grid grid-2">
-<div class="field"><label for="c-assets">Approximate countable assets ($)</label><input id="c-assets" name="assets" inputmode="decimal" placeholder="e.g. 150000"><p class="hint">For married couples, include both spouses' countable assets. Leave out the home, one vehicle, and household goods.</p></div>
-<div class="field"><label for="c-income">Approximate monthly income of the person needing care ($)</label><input id="c-income" name="income" inputmode="decimal" placeholder="e.g. 2400"></div>
-</div>
-<div class="field"><label for="c-gifts">Optional: gifts or transfers in the last 60 months ($)</label><input id="c-gifts" name="gifts" inputmode="decimal" placeholder="e.g. 0"><p class="hint">Used only to illustrate a possible penalty period.</p></div>
-<button class="btn btn-primary" type="submit">Calculate estimate</button>
-</form>
-<div class="results" id="calc-results" role="region" aria-live="polite" aria-label="Estimate results" hidden></div>
-<noscript><p class="callout">The estimator needs JavaScript. You can still read the figures on our <a href="${p}maine-medicaid-planning/">Maine</a> and <a href="${p}new-hampshire-medicaid-planning/">New Hampshire</a> guides.</p></noscript>
-
-<h2>How the estimate works</h2>
-<ul>
-<li><strong>Maine, married:</strong> the at-home spouse may keep countable assets up to $162,660 (2026 ceiling). The estimate also assumes the nursing home spouse may keep about $2,000.</li>
-<li><strong>New Hampshire, married:</strong> the protected amount is half the countable assets, but not less than $32,532 and not more than $162,660. The estimate also assumes the nursing home spouse may keep about $2,500.</li>
-<li><strong>Maine, single:</strong> allowance of up to $10,000 ($2,000 base plus up to $8,000 excluded savings).</li>
-<li><strong>New Hampshire, single:</strong> allowance of up to $7,500 ($2,500 limit with disregard up to $7,500).</li>
-<li><strong>Income:</strong> compared with the $2,982 monthly nursing home income standard.</li>
-<li><strong>Penalty:</strong> gifts divided by the 2026 divisor ($13,339/month in Maine; about $12,892.60/month in New Hampshire).</li>
-</ul>
-<div class="disclaimer-box">This estimator provides general educational information only. It is not an eligibility determination, legal advice, or a recommendation to buy any financial product. Medicaid eligibility is decided by the state agency.</div>
-${faqHtml(calcFaqs)}
+${["ME", "NH", "VT"].map((c) => leadForm(p, { id: "checklist-" + F[c].slug, state: c, magnet: F[c].leadMagnet, title: "Get Free " + CHECKLISTS[c].title, intro: "Complete the short form to see the " + F[c].name + " checklist summary.", button: "Get Free " + CHECKLISTS[c].title })).join("\n")}
+<div class="disclaimer-box"><strong>Compliance note:</strong> ${DISCLAIMER_SHORT}</div>
+${faqHtml(checklistFaqs)}
 `
 };
 
-export const contact = {
-  path: "/contact/",
-  nav: "Contact",
-  title: "Contact: Ask to Be Connected with a Maine or NH Medicaid Planning Professional",
-  description: "Send a short, no-obligation request to be connected with an independent elder-law attorney or licensed specialist who works with Maine and New Hampshire nursing home Medicaid families.",
-  h1: "Ask to be connected with a qualified professional",
-  scripts: ["assets/site.js"],
-  faqs: [],
+const methodFaqs = [
+  { q: "Where do the 2026 figures on New England Medicaid Guide come from?", a: "Figures come from official state publications: the 2026 MaineCare Eligibility Guidelines and MaineCare Eligibility Manual, New Hampshire DHHS releases and manuals, Vermont's 2026 Standards Change for Healthcare and Vermont eligibility rules, plus CMS spousal impoverishment standards and the CareScout 2025 Cost of Care Survey for nursing home costs." },
+  { q: "How often are the figures checked?", a: "Figures were last verified on Dec 22, 2026. Medicaid standards often change each January, and spousal income standards can change on July 1, so figures are re-checked at those times." }
+];
+
+export const methodology = {
+  path: "/methodology/",
+  nav: "Methodology",
+  title: "Methodology, Sources & Editorial Standards | New England Medicaid Guide",
+  description: "How New England Medicaid Guide researches and verifies 2026 Medicaid nursing home figures for Maine, New Hampshire, and Vermont, with sources, last-checked date, and disclosures.",
+  h1: "Methodology, sources, and editorial standards",
+  faqs: methodFaqs,
   body: (p) => `
-<p class="eyebrow">No-obligation inquiry</p>
-<h1>Ask to be connected with a qualified professional</h1>
-<p class="lede">Tell us a little about your situation. If you choose, your request can be shared with an independent elder-law attorney or licensed specialist serving Maine or New Hampshire families.</p>
-${formBlock(p)}
+<nav class="crumbs" aria-label="Breadcrumb"><a href="${link(p, "/")}">Home</a> &rsaquo; <span>Methodology</span></nav>
+<h1>Methodology, sources, and editorial standards</h1>
+<p class="answer"><strong>Short answer:</strong> Every dollar figure on this site is taken from official state Medicaid publications, CMS standards, or the CareScout Cost of Care Survey, and was last verified on ${VERIFIED_LABEL}. Worked examples are illustrations only.</p>
+<h2>Editorial standards</h2>
+<ul>
+<li>We prefer official state agency publications and rules, then federal CMS standards, then the CareScout Cost of Care Survey for costs.</li>
+<li>We do not publish figures we cannot trace to a source, and we label illustrative examples clearly.</li>
+<li>Content is educational and written in plain English for families, not as advice for any individual situation.</li>
+<li>We re-check figures each January and after July spousal-income updates.</li>
+</ul>
+<h2>Disclosure</h2>
+<div class="disclaimer-box"><p><strong>Unlicensed educational resource.</strong> ${DISCLAIMER_SHORT} New England Medicaid Guide is not a law firm, is not licensed to give legal, tax, financial, or insurance advice, and does not sell, recommend, or solicit insurance or annuity products. It is not affiliated with or endorsed by MaineCare, the Maine Department of Health and Human Services, the New Hampshire Department of Health and Human Services, the Vermont Agency of Human Services, or any government agency.</p><p>If you ask for an introduction, your details may be shared with an independent elder-law attorney or licensed specialist in your state. Any arrangement with such professionals is a flat marketing fee and is not based on whether you hire them or buy any product.</p></div>
+<h2>Sources by state</h2>
+${allSourcesHtml()}
+${faqHtml(methodFaqs)}
 `
 };
 
 export const disclaimer = {
   path: "/disclaimer/",
-  nav: null,
-  title: "Disclaimer & Privacy: Northern New England Medicaid Guide",
-  description: "Educational disclaimer and privacy information for Northern New England Medicaid Guide: not a law firm, not legal advice, not insurance solicitation, independent of MaineCare and NH DHHS.",
+  title: "Disclaimer & Privacy | New England Medicaid Guide",
+  description: "Educational disclaimer and privacy information for New England Medicaid Guide, covering Maine, New Hampshire, and Vermont nursing home Medicaid information.",
   h1: "Disclaimer and privacy",
-  faqs: [],
   body: (p) => `
 <h1>Disclaimer and privacy</h1>
 <h2>Educational resource only</h2>
-<p>Northern New England Medicaid Guide provides general educational information about nursing home Medicaid planning in Maine and New Hampshire. It is <strong>not a law firm</strong>, and nothing on this site is <strong>legal, tax, or financial advice</strong>. Reading this site or sending an inquiry does not create an attorney-client relationship.</p>
-<h2>Not an insurance solicitation</h2>
-<p>This site does not sell, recommend, or solicit any annuity, insurance policy, or financial product. Descriptions of Medicaid-compliant annuities are educational only.</p>
-<h2>Independent of government agencies</h2>
-<p>This site is independent and is <strong>not affiliated with, endorsed by, or operated by MaineCare, the Maine Department of Health and Human Services, New Hampshire DHHS</strong>, or any government agency. For official determinations, contact the state agency.</p>
-<h2>Figures and accuracy</h2>
-<p>We aim to use current published figures and list sources on our state guides. Rules and amounts change. Verify with the state agency or a qualified elder-law attorney before acting.</p>
-<h2>Referrals</h2>
-<p>If you submit an inquiry, your information may be shared with an independent elder-law attorney or licensed specialist, who may pay a flat fee for marketing or referral services where permitted by law and professional conduct rules. You are never obligated to hire anyone, and you may contact professionals directly.</p>
+<p>New England Medicaid Guide is an independent educational resource. It is not a law firm and does not provide legal, tax, or financial advice. It does not sell, recommend, or solicit insurance or annuity products. It is not affiliated with or endorsed by MaineCare, Maine DHHS, NH DHHS, the Vermont Agency of Human Services, or any government agency. Rules and figures change; confirm with the state agency or a qualified elder-law attorney licensed in your state.</p>
 <h2>Privacy</h2>
-<p>The estimator runs in your browser and does not transmit your entries. If you submit the inquiry form, we collect the details you provide (name, phone, email, state, situation, timeline, and notes) to respond to your request and, with your consent, share it with a professional. We do not sell personal information for unrelated marketing. Please do not submit Social Security numbers, account numbers, or detailed medical information.</p>
+<p>When you submit a form, we receive the details you enter (such as email, state, marital status, timeline, and optional name, phone, county, and notes). We use them to show your checklist and, only if you check the optional introduction box, to share them with an independent licensed professional in your state. We do not sell personal information. Please do not submit Social Security numbers, account numbers, or medical records. Form submissions are delivered by email through Resend, an email delivery provider.</p>
+<p>See also our <a href="${link(p, "/methodology/")}">methodology and sources</a>.</p>
 `
 };
 
 export const notFound = {
   path: "/404.html",
-  nav: null,
-  title: "Page not found | Northern New England Medicaid Guide",
-  description: "The page you requested could not be found.",
-  h1: "Page not found",
   noindex: true,
-  faqs: [],
-  body: (p) => `<h1>Page not found</h1><p>Sorry, we couldn't find that page.</p><ul><li><a href="${p}">Home</a></li><li><a href="${p}maine-medicaid-planning/">Maine guide</a></li><li><a href="${p}new-hampshire-medicaid-planning/">New Hampshire guide</a></li><li><a href="${p}emergency-nursing-home-checklist/">72-hour checklist</a></li></ul>`
+  title: "Page not found | New England Medicaid Guide",
+  description: "The page you requested could not be found. Browse the Maine, New Hampshire, and Vermont Medicaid nursing home guides.",
+  h1: "Page not found",
+  body: (p) => `<h1>Page not found</h1><p>Try the <a href="${link(p, "/")}">home page</a>, or go to <a href="${link(p, "/maine/")}">Maine</a>, <a href="${link(p, "/new-hampshire/")}">New Hampshire</a>, <a href="${link(p, "/vermont/")}">Vermont</a>, or the <a href="${link(p, "/crisis-checklist/")}">free checklists</a>.</p>`
 };

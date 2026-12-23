@@ -1,4 +1,4 @@
-/* Maine & NH Medicaid Spend-Down & Penalty Period Estimator (client-side, illustrative only). */
+/* Maine, NH & Vermont Medicaid Spend-Down & Penalty Period Estimator (client-side, illustrative only). */
 (function (root) {
   "use strict";
 
@@ -13,6 +13,16 @@
       applicantMarriedAllowance: 2000,
       incomeCap: 2982,
       penaltyDivisorMonthly: 13339
+    },
+    VT: {
+      name: "Vermont",
+      singleAllowance: 2000,
+      singleNote: "Vermont's $2,000 resource maximum for a long-term care Medicaid applicant.",
+      csraModel: "ceiling",
+      csraMax: 162660,
+      applicantMarriedAllowance: 2000,
+      incomeCap: 2982,
+      penaltyDivisorMonthly: 12535.13
     },
     NH: {
       name: "New Hampshire",
@@ -33,7 +43,7 @@
   }
 
   function estimate(input) {
-    var state = input.state === "NH" ? "NH" : "ME";
+    var state = FIGURES[input.state] ? input.state : "ME";
     var f = FIGURES[state];
     var married = input.marital === "married";
     var assets = num(input.assets);
@@ -45,8 +55,8 @@
       var csra;
       if (f.csraModel === "ceiling") {
         csra = Math.min(assets, f.csraMax);
-        out.csraLabel = "Illustrative amount the at-home spouse may keep (Maine ceiling rule)";
-        out.notes.push("Maine lets the at-home (community) spouse keep the couple's countable assets up to $" + f.csraMax.toLocaleString("en-US") + "; Maine's chart states no minimum.");
+        out.csraLabel = "Illustrative amount the at-home spouse may keep (" + f.name + " maximum-allowance rule)";
+        out.notes.push(f.name + " lets the at-home (community) spouse keep the couple's countable assets up to $" + f.csraMax.toLocaleString("en-US") + (state === "ME" ? "; Maine's chart states no minimum." : "; Vermont deducts the greatest of this maximum, a fair-hearing amount, or a court-ordered amount."));
       } else {
         csra = Math.min(Math.max(assets / 2, f.csraMin), f.csraMax);
         out.csraLabel = "Illustrative protected resource amount for the at-home spouse (half of assets, between $" + f.csraMin.toLocaleString("en-US") + " and $" + f.csraMax.toLocaleString("en-US") + ")";
@@ -70,7 +80,7 @@
     out.incomeOverCap = income > f.incomeCap;
     if (income > 0) {
       out.notes.push(out.incomeOverCap
-        ? "Monthly income is above the $" + f.incomeCap.toLocaleString("en-US") + " nursing-home income standard. " + (state === "ME" ? "Maine has a medically needy spend-down route." : "New Hampshire uses a medically needy route above the cap (net income at or below the facility's Medicaid rate); a Miller trust is generally not required.")
+        ? "Monthly income is above the $" + f.incomeCap.toLocaleString("en-US") + " nursing-home income standard. " + (state === "NH" ? "New Hampshire uses a medically needy route above the cap; a Miller trust is generally not required." : f.name + " has a medically needy route.")
         : "Monthly income is at or below the $" + f.incomeCap.toLocaleString("en-US") + " nursing-home income standard.");
     }
 
@@ -112,7 +122,7 @@
       rows.forEach(function (row) { html += "<dt>" + row[0] + "</dt><dd>" + row[1] + "</dd>"; });
       html += "</dl><ul class=\"note\">" + r.notes.map(function (n) { return "<li>" + n + "</li>"; }).join("") + "</ul>";
       html += "<p class=\"note\"><strong>This is an educational estimate, not an eligibility determination or legal advice.</strong> Actual results depend on exempt assets, the snapshot date, income allocation, and agency decisions.</p>";
-      html += "<div class=\"cta-row\"><a class=\"btn btn-primary\" href=\"" + (window.NNEMG_ROOT || "") + "contact/?state=" + r.state + "&situation=" + (r.married ? "married" : "single") + "#inquiry\">Ask to be connected with a qualified planner</a><a class=\"btn btn-secondary\" href=\"" + (window.NNEMG_ROOT || "") + "emergency-nursing-home-checklist/\">Read the 72-hour checklist</a></div>";
+      html += "<div class=\"cta-row\"><a class=\"btn btn-primary\" href=\"" + (window.NNEMG_ROOT || "") + "contact/?state=" + r.state + "#inquiry\">Ask about a licensed planner introduction</a><a class=\"btn btn-secondary\" href=\"" + (window.NNEMG_ROOT || "") + "crisis-checklist/\">Get a free state checklist</a></div>";
       results.innerHTML = html;
       results.hidden = false;
       results.setAttribute("tabindex", "-1");

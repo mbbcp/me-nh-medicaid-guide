@@ -1,4 +1,4 @@
-/* Northern New England Medicaid Guide: calm, accessible editorial design */
+/* New England Medicaid Guide: calm, accessible editorial design */
 :root{--ink:#1d2a33;--muted:#4a5a66;--bg:#fbfaf7;--surface:#fff;--line:#dde3e6;--brand:#1f4e5f;--brand-dark:#163a47;--accent:#8a5a2b;--soft:#eef4f5;--warn:#fbf3e6;--warn-line:#d9b98a;--ok:#e9f3ee;--focus:#b45309;--radius:12px;--max:72rem}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
@@ -86,3 +86,11 @@ textarea{min-height:7rem;resize:vertical}
 .footer-disclaimer p{max-width:90ch}
 .sources{font-size:1rem;color:var(--muted)}
 @media print{.site-header nav,.cta-row,form.inquiry{display:none}}
+.answer{background:var(--soft);border-left:5px solid var(--brand);border-radius:8px;padding:1rem 1.2rem;font-size:1.15rem}
+.crumbs{font-family:system-ui,sans-serif;font-size:.95rem;color:var(--muted);margin-bottom:.5rem}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:.6rem 1.1rem;margin:.8rem 0}
+.faq-item h3{margin:.3rem 0 .3rem;font-size:1.15rem}
+.checklist-result{background:var(--ok);border:1px solid #9cc7b0;border-radius:10px;padding:1rem 1.3rem;margin-top:1rem}
+.checklist-result h3{margin-top:.2rem}
+.checklist-result[hidden]{display:none}
+.lead-section{margin-top:2.5rem}

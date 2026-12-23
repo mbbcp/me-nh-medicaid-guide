@@ -2,7 +2,7 @@
   "name": "me-nh-medicaid-guide",
   "version": "1.0.0",
   "private": true,
-  "description": "Northern New England Medicaid Guide: static SEO / AI-search site for Maine & New Hampshire emergency nursing home Medicaid planning.",
+  "description": "New England Medicaid Guide: static SEO / AI-search site for Maine, New Hampshire & Vermont emergency nursing home Medicaid planning.",
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",

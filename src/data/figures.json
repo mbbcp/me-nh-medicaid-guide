@@ -1,100 +1,73 @@
 {
   "verifiedOn": "2026-12-22",
+  "verifiedLabel": "Dec 22, 2026",
   "year": 2026,
   "federal": {
-    "mmnaMin": 2705,
-    "mmnaMinEffective": "July 1, 2026",
-    "mmnaMax": 4066.5,
-    "csraFederalMin": 32532,
-    "csraFederalMax": 162660,
-    "sources": [
-      {
-        "label": "CMS informational bulletin: 2026 SSI and spousal impoverishment standards (Apr 27, 2026; July 1 update)",
-        "url": "https://www.medicaid.gov/federal-policy-guidance/downloads/cib04272026.pdf"
-      }
-    ]
-  },
-  "ME": {
-    "name": "Maine",
-    "program": "MaineCare",
-    "agency": "Maine DHHS Office for Family Independence (OFI)",
-    "individualBaseAssetLimit": 2000,
-    "individualSavingsExclusion": 8000,
-    "coupleBaseAssetLimit": 3000,
-    "coupleSavingsExclusion": 12000,
-    "incomeCap": 2982,
-    "incomeRule": "medically-needy",
-    "medicallyNeedyPIL1": 315,
-    "medicallyNeedyPIL2": 341,
-    "csraModel": "ceiling",
-    "csraMax": 162660,
-    "csraMin": null,
-    "mmnaMin": 2705,
-    "mmnaMax": 4066.5,
-    "personalNeedsAllowance": 40,
-    "penaltyDivisorMonthly": 13339,
-    "homeEquityLimit": 750000,
-    "lookbackMonths": 60,
-    "medianSemiPrivateMonthly": 13976,
-    "medianPrivateMonthly": 14904,
-    "sources": [
-      {
-        "label": "MaineCare Eligibility Manual, 10-144 C.M.R. ch. 332 (Maine Secretary of State)",
-        "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/144c332-2026-208-AMD.docx"
-      },
-      {
-        "label": "Brevy Care, Maine Medicaid Nursing Home Coverage 2026 (secondary summary of MaineCare 2026 guidelines; verified Dec 8, 2026)",
-        "url": "https://brevy.com/medicaid/maine/long-term-care-nursing-home"
-      },
-      {
-        "label": "CareScout 2025 Cost of Care Survey, Maine",
-        "url": "https://www.lilisity.com/costs/maine/"
-      }
-    ]
-  },
-  "NH": {
-    "name": "New Hampshire",
-    "program": "New Hampshire Medicaid",
-    "agency": "NH DHHS",
-    "individualBaseAssetLimit": 2500,
-    "individualDisregardUpTo": 7500,
-    "coupleBaseAssetLimit": 4000,
-    "incomeCap": 2982,
-    "incomeRule": "both",
-    "csraModel": "half",
     "csraMin": 32532,
     "csraMax": 162660,
-    "mmnaMin": 2705,
-    "mmnaShelterAllowance": 812,
-    "mmnaMax": 4067,
-    "personalNeedsAllowance": 93,
-    "penaltyDivisorDaily": 423.82,
-    "penaltyDivisorMonthly": 12892.6,
-    "homeEquityLimit": 752000,
-    "lookbackMonths": 60,
-    "medianSemiPrivateMonthly": 12243,
-    "medianPrivateMonthly": 13444,
-    "sources": [
-      {
-        "label": "NH DHHS State Release SR 26-01 (January 2026 standards)",
-        "url": "https://www.dhhs.nh.gov/sr_htm/html/sr_26-01_dated_01_26.htm"
-      },
-      {
-        "label": "NH DHHS Medical Assistance Manual 419.03, Determining the Protected Resource Amount",
-        "url": "https://www.dhhs.nh.gov/mam_htm/html/419_03_determining_the_protected_resource_amount_mam.htm"
-      },
-      {
-        "label": "Brevy Care, New Hampshire Medicaid Long-Term Care & CFI Waiver (2026)",
-        "url": "https://brevy.com/medicaid/new-hampshire/long-term-care"
-      },
-      {
-        "label": "NH DHHS Policy Release 26-20, Nursing Facility Appendix A rates (July 2026), as reported by Clear Money Guide",
-        "url": "https://clearmoneyguide.com/medicaid-penalty-divisor-new-hampshire/"
-      },
-      {
-        "label": "CareScout 2025 Cost of Care Survey, New Hampshire",
-        "url": "https://fundingdependency.com/resources/cost-of-care/new-hampshire/"
-      }
-    ]
+    "lookbackMonths": 60
+  },
+  "ME": {
+    "code": "ME",
+    "name": "Maine",
+    "slug": "maine",
+    "program": "MaineCare",
+    "agency": "Maine Department of Health and Human Services, Office for Family Independence",
+    "individualLimit": "$2,000 base asset limit, plus up to $8,000 of excluded savings",
+    "csra": "Up to $162,660 (the community spouse keeps the couple's countable assets up to this ceiling; no minimum is stated)",
+    "csraShort": "Up to $162,660 (ceiling)",
+    "mmna": "$2,705 to $4,066.50 a month (federal spousal income standards)",
+    "incomeStandard": "$2,982 a month nursing facility income limit; medically needy spend-down available",
+    "pna": "$40 a month",
+    "penaltyDivisor": "$13,339 a month",
+    "homeEquity": "$750,000",
+    "ira": "Countable as savings; IRAs are listed in Maine's savings exclusion, so up to $8,000 of savings (including IRAs) may be excluded for an individual",
+    "annuity": "State of Maine must be named remainder beneficiary in the first position, or in the second position after the community spouse or a minor or disabled child",
+    "semiPrivate": "$13,976",
+    "private": "$14,904",
+    "leadMagnet": "maine-first-72-hours-csra-checklist",
+    "leadMagnetTitle": "Maine 2026 First-72-Hours Nursing-Home & CSRA Checklist"
+  },
+  "NH": {
+    "code": "NH",
+    "name": "New Hampshire",
+    "slug": "new-hampshire",
+    "program": "New Hampshire Medicaid",
+    "agency": "New Hampshire Department of Health and Human Services",
+    "individualLimit": "$2,500, with resources between $2,500 and $7,500 disregarded for nursing facility applicants age 18+",
+    "csra": "Greatest of half the couple's countable resources or $32,532, up to $162,660 (or a court or appeals amount)",
+    "csraShort": "$32,532 minimum to $162,660 maximum (half of resources)",
+    "mmna": "$2,705 base, plus shelter costs above $812, up to $4,067 a month",
+    "incomeStandard": "$2,982 a month income cap, with a medically needy route above the cap",
+    "pna": "$93 a month",
+    "penaltyDivisor": "$423.82 a day (about $12,892.60 a month)",
+    "homeEquity": "$752,000",
+    "ira": "Countable resource; the balance after any early-withdrawal penalty is counted",
+    "annuity": "State of New Hampshire must be named as contingent or secondary beneficiary, or as primary beneficiary if a spouse, minor child, or disabled child exists but none is named primary",
+    "semiPrivate": "$12,243",
+    "private": "$13,444",
+    "leadMagnet": "new-hampshire-crisis-spend-down-checklist",
+    "leadMagnetTitle": "New Hampshire 2026 Crisis Spend-Down Checklist"
+  },
+  "VT": {
+    "code": "VT",
+    "name": "Vermont",
+    "slug": "vermont",
+    "program": "Vermont Long-Term Care Medicaid (Choices for Care)",
+    "agency": "Vermont Agency of Human Services / Department of Vermont Health Access",
+    "individualLimit": "$2,000 resource maximum",
+    "csra": "Up to $162,660 (Vermont deducts the greatest of the CSRA maximum, a fair-hearing amount, or a court-ordered amount)",
+    "csraShort": "Up to $162,660 (maximum deducted)",
+    "mmna": "$2,707 standard income allocation, up to $4,066.50 maximum income allocation",
+    "incomeStandard": "$2,982 a month institutional income standard; medically needy route also exists",
+    "pna": "$79.93 a month",
+    "penaltyDivisor": "$12,535.13 a month ($417.84 a day), effective Oct 1, 2025",
+    "homeEquity": "$752,000",
+    "ira": "Retirement funds, including IRAs, are excluded in specific situations; for a married LTC applicant, an IRA or work-related pension can be treated as excluded for the spouse's benefit without changing title",
+    "annuity": "Vermont Medicaid must be named first remainder beneficiary, or secondary after the community spouse or a minor or disabled child",
+    "semiPrivate": "$14,113",
+    "private": "$15,528",
+    "leadMagnet": "vermont-nursing-home-asset-protection-checklist",
+    "leadMagnetTitle": "Vermont 2026 Nursing-Home & Asset-Protection Checklist"
   }
 }
