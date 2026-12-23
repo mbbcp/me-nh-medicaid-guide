@@ -1,4 +1,4 @@
-import { F, VERIFIED, VERIFIED_LABEL, faqHtml, sourcesHtml, leadForm, link, DISCLAIMER_SHORT } from "./common.mjs";
+import { F, VERIFIED, VERIFIED_LABEL, faqHtml, sourcesHtml, leadForm, link, DISCLAIMER_SHORT, uplBox, crisisSteps, qaLinksHtml } from "./common.mjs";
 
 const comparisonTable = () => `<div class="table-scroll"><table>
 <caption>2026 nursing home Medicaid figures: Maine, New Hampshire, and Vermont (last verified ${VERIFIED_LABEL})</caption>
@@ -36,19 +36,23 @@ export const home = {
   nav: "Home",
   title: "New England Medicaid Guide: 2026 Nursing Home Crisis & Spend-Down Rules for Maine, NH & Vermont",
   description: "Plain-English 2026 nursing home Medicaid crisis and spend-down guide for Maine, New Hampshire, and Vermont: asset limits, spousal protections (CSRA), annuities, IRAs, and free state checklists.",
-  h1: "New England Medicaid crisis and spend-down guide for nursing home families",
+  h1: "Parent or spouse in a nursing home? Protect assets in a Maine, New Hampshire, or Vermont Medicaid crisis",
   faqs: homeFaqs,
   body: (p) => `
 <section class="hero">
 <p class="eyebrow">Maine &middot; New Hampshire &middot; Vermont &middot; 2026 rules</p>
-<h1>New England Medicaid crisis and spend-down guide for nursing home families</h1>
-<p class="answer"><strong>Short answer:</strong> When a spouse or parent enters a nursing home in Maine, New Hampshire, or Vermont, Medicaid long-term care has strict asset limits (about $2,000 to $7,500 for a single applicant in 2026), but a married at-home spouse can keep up to $162,660 of the couple's countable assets. The exact rules differ by state, so start with your state's guide below.</p>
-<p class="lede">A hospital discharge to a nursing home can force families to make financial decisions within days. This guide explains, in plain English, the 2026 nursing home Medicaid rules in each northern New England state, how crisis spend-down planning works, and how to request a free state checklist.</p>
-<div class="cta-row"><a class="btn btn-primary" href="${link(p, "/crisis-checklist/")}">Get a free 2026 state checklist</a><a class="btn btn-secondary" href="${link(p, "/spend-down-calculator/")}">Try the spend-down estimator</a></div>
+<h1>Parent or spouse in a nursing home? Protect assets in a Maine, New Hampshire, or Vermont Medicaid crisis</h1>
+<p class="answer"><strong>Short answer:</strong> When a spouse or parent enters a nursing home in Maine, New Hampshire, or Vermont, Medicaid long-term care has strict asset limits (about $2,000 to $7,500 for a single applicant in 2026), but a married at-home spouse can keep up to $162,660 of the couple's countable assets. The exact rules differ by state. Start with the free 60-second Crisis Asset Protection Estimator, then ask for a free review from a licensed specialist in your state.</p>
+<p class="lede">A hospital discharge to a nursing home can force families to make financial decisions within days. This guide explains, in plain English, the 2026 nursing home Medicaid rules in Maine, New Hampshire, and Vermont. It is free educational information and can match families who ask with a licensed elder-law attorney or licensed long-term care planning specialist.</p>
+<div class="cta-row"><a class="btn btn-primary" href="${link(p, "/spend-down-calculator/")}">Start the 60-second Crisis Estimator</a><a class="btn btn-secondary" href="#inquiry">Request a free specialist review</a></div>
 <p class="meta">${VERIFIED}</p>
 </section>
 
 <div class="callout"><span class="callout-title">Please pause before signing or giving anything away</span><p>Before signing a nursing home admission agreement as the "responsible party," transferring a house, or giving money to children, consider speaking with a qualified elder-law attorney licensed in your state. Well-meant steps can create personal liability or Medicaid penalty periods.</p></div>
+
+${uplBox(p)}
+
+${crisisSteps(p, "#inquiry")}
 
 <h2 id="states">Choose your state</h2>
 ${stateCards(p)}
@@ -60,16 +64,18 @@ ${comparisonTable()}
 <p>Crisis planning means lawful planning done when nursing home care is imminent or has already begun. The right approach depends heavily on whether the person needing care is married.</p>
 <div class="grid grid-3">
 <article class="card"><h3>Married couple: CSRA and a Medicaid-compliant annuity</h3><p>The couple's countable assets are assessed together. The at-home (community) spouse keeps a protected amount, the CSRA. Assets above that may be spent on care or, in some cases, converted into an income stream for the at-home spouse through a Medicaid-compliant annuity that meets state remainder-beneficiary rules. <em>Example:</em> a New Hampshire couple with $100,000 in countable assets would protect half ($50,000) for the at-home spouse.</p></article>
-<article class="card"><h3>Single applicant: the "half-a-loaf" concept</h3><p>For a single, widowed, or divorced applicant, planners sometimes discuss gifting part of the excess assets (which starts a penalty period) while using the rest to pay privately or cover care during the penalty. This is risky and fact-specific. <em>Example:</em> in Maine, a $13,339 gift equals about one month of penalty in 2026.</p></article>
+<article class="card"><h3>Single applicant: know the 2026 limit first</h3><p>For a single, widowed, or divorced applicant, the first step is comparing countable assets with the 2026 limit: a $2,000 base plus up to $8,000 of excluded savings in Maine, $2,500 with $2,500 to $7,500 disregarded in New Hampshire, and $2,000 in Vermont. The estimator shows an illustration of the amount above the limit, and a licensed specialist can review the options before anything is moved.</p></article>
 <article class="card"><h3>IRAs and retirement accounts</h3><p>Retirement accounts are often the largest asset a family has, and each state treats them differently. Maine counts IRAs as savings but excludes up to $8,000 of savings; New Hampshire counts IRAs; Vermont excludes retirement funds in specific situations and has a special rule for married couples. See your state page for details.</p></article>
 </div>
 
+${qaLinksHtml(p)}
+
 <h2>Free 2026 state checklists</h2>
-<p>Each checklist walks through the first days of a nursing home admission, the documents to gather, and the 2026 figures for that state. <a href="${link(p, "/crisis-checklist/")}">Choose your state's checklist</a>.</p>
+<p>Each checklist walks through the first days of a nursing home admission, the documents to gather, and the 2026 figures for that state. <a href="${link(p, "/crisis-checklist/")}">Choose your state's checklist</a>, or read the <a href="${link(p, "/emergency-medicaid-spend-down-checklist/")}">emergency Medicaid spend-down checklist</a>.</p>
 
 <div class="disclaimer-box"><strong>Compliance note:</strong> ${DISCLAIMER_SHORT} New England Medicaid Guide is not a law firm, does not sell or solicit insurance or annuities, and is not affiliated with MaineCare, NH DHHS, Vermont Medicaid, or any government agency.</div>
 
-${leadForm(p, { id: "inquiry", state: "", magnet: "home-crisis-guide", title: "Get your state's 2026 crisis guide", intro: "Choose your state and we'll show your state's 2026 checklist summary right away. You can also ask for a free introduction to a licensed specialist in your state.", button: "Show my state's checklist" })}
+${leadForm(p, { id: "inquiry", state: "", magnet: "home-crisis-guide", title: "Request a free licensed specialist review", intro: "Choose your state and we'll show your state's 2026 crisis checklist summary right away. Check the optional introduction box if you would like to be matched with a licensed elder-law attorney or licensed long-term care planning specialist in your state for a free review.", button: "Send my request" })}
 
 ${faqHtml(homeFaqs)}
 <h2>Sources</h2>
@@ -190,9 +196,14 @@ function statePage(code) {
 <p class="eyebrow">${s.name} &middot; ${s.program} &middot; 2026</p>
 <h1>${c.h1}</h1>
 <p class="answer"><strong>Short answer:</strong> ${c.answer}</p>
-<div class="cta-row"><a class="btn btn-primary" href="#checklist">${c.magnetButton}</a><a class="btn btn-secondary" href="${link(p, "/crisis-checklist/")}">All state checklists</a></div>
+<div class="cta-row"><a class="btn btn-primary" href="${link(p, "/spend-down-calculator/")}">Start the 60-second Crisis Estimator</a><a class="btn btn-secondary" href="#checklist">Request a free ${s.name} specialist review</a></div>
+<p><a href="#checklist">${c.magnetButton}</a></p>
 <p class="meta">${VERIFIED}</p>
 </section>
+
+${uplBox(p)}
+
+${crisisSteps(p, "#checklist")}
 
 <h2 id="rules">2026 ${s.name} nursing home Medicaid rules</h2>
 <div class="table-scroll"><table>
@@ -215,9 +226,11 @@ ${c.rules.map(([k, v]) => `<tr><th scope="row">${k}</th><td>${v}</td></tr>`).joi
 ${c.annuityIra}
 <div class="callout"><span class="callout-title">Educational information only</span><p>This is not legal, tax, or financial advice and not a recommendation or offer to buy any annuity or insurance product.</p></div>
 
-${leadForm(p, { id: "checklist", state: code, magnet: s.leadMagnet, title: c.magnetButton, intro: "Enter your email and we'll show the " + s.name + " 2026 checklist summary on this page right away. You can also ask for a free introduction to a licensed " + s.name + " specialist.", button: c.magnetButton })}
+${leadForm(p, { id: "checklist", state: code, magnet: s.leadMagnet, title: c.magnetButton, intro: "Enter your email and we'll show the " + s.name + " 2026 checklist summary on this page right away. Check the optional introduction box to ask for a free review from a licensed " + s.name + " elder-law attorney or licensed long-term care planning specialist.", button: c.magnetButton })}
 
 ${faqHtml(c.faqs)}
+
+${qaLinksHtml(p)}
 
 <h2>Other state guides</h2>
 <ul>${others.map((o) => `<li><a href="${link(p, "/" + F[o].slug + "/")}">${F[o].name} Medicaid nursing home guide (2026)</a></li>`).join("")}<li><a href="${link(p, "/")}">Compare Maine, New Hampshire, and Vermont side by side</a></li></ul>

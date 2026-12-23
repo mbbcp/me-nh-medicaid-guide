@@ -37,7 +37,21 @@ export const allSourcesHtml = () => ["ME", "NH", "VT"].map((c) => `<h3>${figures
 
 export const faqHtml = (faqs) => `<section class="faq" aria-labelledby="faq-title"><h2 id="faq-title">Frequently asked questions</h2>${faqs.map((f) => `<div class="faq-item"><h3>${f.q}</h3><p>${f.a}</p></div>`).join("\n")}</section>`;
 
-export const DISCLAIMER_SHORT = "Educational resource, not legal or financial advice; inquiries routed to licensed state providers.";
+export const DISCLAIMER_SHORT = "Free educational information and a referral/matching service, not legal or financial advice; introductions to licensed state professionals are made only when you ask.";
+
+// Plain-English UPL-safe positioning used on the homepage, state hubs, estimator, and Q&A pages.
+export const uplBox = (p) => `<div class="disclaimer-box upl-disclosure"><p><strong>About this site:</strong> New England Medicaid Guide is free educational information and a referral/matching service. It helps families in Maine, New Hampshire, and Vermont connect with licensed elder-law attorneys or licensed Medicaid-compliant annuity and long-term care insurance specialists. It is not a law firm, does not give legal, tax, financial, or insurance advice, and does not represent anyone. Nothing on this site creates an attorney-client relationship. Any advice comes only from the independent licensed professional you choose to work with, on that professional's own terms. <a href="${link(p, "/disclaimer/")}">Full disclaimer</a>.</p></div>`;
+
+// Crisis path: 60-second estimator -> free specialist review request.
+export const crisisSteps = (p, formAnchor) => `<section class="crisis-steps" aria-labelledby="crisis-steps-title"><h2 id="crisis-steps-title">Two steps if a loved one is in, or entering, a nursing home</h2><ol><li><strong>Run the 60-second Crisis Asset Protection Estimator.</strong> Pick your state, say whether the person is married, and enter countable assets to see an illustration of what may be protected and what may be exposed under 2026 rules.</li><li><strong>Ask for a free licensed specialist review.</strong> Share your details and, if you check the optional introduction box, we can match you with a licensed elder-law attorney or licensed long-term care planning specialist in your state. Please don't move money, sign as the "responsible party," or buy any product before that review.</li></ol><div class="cta-row"><a class="btn btn-primary" href="${link(p, "/spend-down-calculator/")}">Start the 60-second Crisis Estimator</a><a class="btn btn-secondary" href="${formAnchor}">Request a free specialist review</a></div></section>`;
+
+export const QA_LINKS = [
+  ["/nursing-home-medicaid-married-couple-asset-protection/", "Nursing home Medicaid for a married couple: 2026 asset protection in Maine, NH &amp; Vermont"],
+  ["/do-we-have-to-sell-our-house-for-medicaid-new-england/", "Do we have to sell our house for Medicaid in New England?"],
+  ["/medicaid-compliant-annuity-crisis-planning-new-england/", "Medicaid-compliant annuities in a nursing home crisis: how they work"],
+  ["/emergency-medicaid-spend-down-checklist/", "Emergency Medicaid spend-down checklist after a nursing home admission"]
+];
+export const qaLinksHtml = (p, exclude = "") => `<section class="qa-links" aria-labelledby="qa-links-title"><h2 id="qa-links-title">Crisis questions families ask most</h2><ul>${QA_LINKS.filter(([u]) => u !== exclude).map(([u, t]) => `<li><a href="${link(p, u)}">${t}</a></li>`).join("")}</ul></section>`;;
 
 export const link = (p, path) => (path === "/" ? (p === "./" ? "./" : p) : p + path.slice(1));
 

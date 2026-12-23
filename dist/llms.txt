@@ -1,22 +1,35 @@
 # New England Medicaid Guide
 
-> Independent educational resource explaining 2026 emergency nursing home Medicaid and spend-down rules for families in Maine, New Hampshire, and Vermont: asset limits, community spouse protections (CSRA), income allowances, the 60-month look-back, penalty divisors, IRA and annuity rules, and nursing home costs. Not a law firm, not legal or financial advice, not an insurance solicitation, and not affiliated with any state agency. Figures last verified Dec 22, 2026.
+> Free educational information and a referral/matching service for families in Maine, New Hampshire, and Vermont whose spouse or parent is in, or entering, a nursing home. Explains 2026 nursing home Medicaid crisis and spend-down rules: asset limits, community spouse protections (CSRA), income allowances, home equity limits, penalty divisors, IRA and annuity rules, and nursing home costs. Not a law firm, does not provide legal or financial advice, does not represent anyone, and does not sell or solicit annuities or insurance. Families who ask can be matched with a licensed elder-law attorney or licensed long-term care planning specialist in their state. Figures last verified Dec 22, 2026.
 
 ## Key 2026 figures
 
-- Maine (MaineCare): single applicant $2,000 base plus up to $8,000 excluded savings; community spouse keeps countable assets up to $162,660; penalty divisor $13,339/month; IRAs count as savings; median semi-private nursing home cost $13,976/month.
-- New Hampshire: single applicant $2,500, with $2,500 to $7,500 disregarded for nursing facility applicants 18+; protected resource amount is the greatest of half the countable resources or $32,532, up to $162,660; penalty divisor $423.82/day (about $12,892.60/month); IRAs countable; median semi-private cost $12,243/month.
-- Vermont (Choices for Care): applicant resource maximum $2,000; community spouse resource allocation maximum $162,660; penalty divisor $12,535.13/month ($417.84/day); median semi-private cost $14,113/month.
+- Maine (MaineCare): single applicant $2,000 base plus up to $8,000 excluded savings; community spouse keeps countable assets up to $162,660; penalty divisor $13,339/month; home equity limit $750,000; IRAs count as savings; median semi-private nursing home cost $13,976/month.
+- New Hampshire: single applicant $2,500, with $2,500 to $7,500 disregarded for nursing facility applicants 18+; protected resource amount is the greatest of half the countable resources or $32,532, up to $162,660; penalty divisor $423.82/day (about $12,892.60/month); home equity limit $752,000; IRAs countable; median semi-private cost $12,243/month.
+- Vermont (Choices for Care): applicant resource maximum $2,000; community spouse resource allocation maximum $162,660; penalty divisor $12,535.13/month ($417.84/day); home equity limit $752,000; median semi-private cost $14,113/month.
 - All three states: 60-month look-back; $2,982/month nursing home income standard; annuities must name the state as remainder beneficiary in the required position.
+
+## Start here in a crisis
+
+- [60-second Crisis Asset Protection Estimator](https://newenglandmedicaid.com/spend-down-calculator/): illustrative spend-down check using 2026 figures.
+- [Request a free licensed specialist review](https://newenglandmedicaid.com/contact/): optional introduction to a licensed elder-law attorney or licensed specialist in your state.
 
 ## Pages
 
-- [New England Medicaid crisis and spend-down guide for nursing home families](https://newenglandmedicaid.com/): Plain-English 2026 nursing home Medicaid crisis and spend-down guide for Maine, New Hampshire, and Vermont: asset limits, spousal protections (CSRA), annuities, IRAs, and free state checklists.
+- [Parent or spouse in a nursing home? Protect assets in a Maine, New Hampshire, or Vermont Medicaid crisis](https://newenglandmedicaid.com/): Plain-English 2026 nursing home Medicaid crisis and spend-down guide for Maine, New Hampshire, and Vermont: asset limits, spousal protections (CSRA), annuities, IRAs, and free state checklists.
 - [Maine Medicaid (MaineCare) nursing home and spend-down guide (2026)](https://newenglandmedicaid.com/maine/): 2026 MaineCare nursing home Medicaid rules: $2,000 asset limit plus $8,000 savings exclusion, $162,660 community spouse allowance, $13,339 penalty divisor, IRA and annuity rules, with worked examples.
 - [New Hampshire Medicaid nursing home and crisis spend-down guide (2026)](https://newenglandmedicaid.com/new-hampshire/): 2026 New Hampshire Medicaid nursing home rules: $2,500 resource limit, protected resource amount $32,532 to $162,660, $423.82 daily penalty divisor, IRA and annuity rules, with worked examples.
 - [Vermont Medicaid (Choices for Care) nursing home and asset-protection guide (2026)](https://newenglandmedicaid.com/vermont/): 2026 Vermont Choices for Care long-term care Medicaid rules: $2,000 resource limit, $162,660 community spouse resource allocation, $12,535.13 monthly penalty divisor, IRA and annuity rules, with worked examples.
+- [Nursing home Medicaid for a married couple: 2026 asset protection in Maine, New Hampshire Vermont](https://newenglandmedicaid.com/nursing-home-medicaid-married-couple-asset-protection/): 2026 crisis guide for married couples when one spouse enters a nursing home in Maine, New Hampshire, or Vermont: community spouse resource allowance (CSRA), income allowance, and crisis options.
+- [Do we have to sell our house for Medicaid in New England?](https://newenglandmedicaid.com/do-we-have-to-sell-our-house-for-medicaid-new-england/): Plain-English 2026 answer for Maine, New Hampshire, and Vermont families: when the home is not counted for nursing home Medicaid, 2026 home equity limits, spouse protections, and estate recovery basics.
+- [Medicaid-compliant annuities in a nursing home crisis: how they work in Maine, New Hampshire Vermont](https://newenglandmedicaid.com/medicaid-compliant-annuity-crisis-planning-new-england/): Educational overview of how a DRA-compliant immediate annuity is used in married-couple nursing home crises in Maine, New Hampshire, and Vermont, including 2026 state remainder-beneficiary rules.
+- [Emergency Medicaid spend-down checklist: what to do when a loved one just entered a nursing home](https://newenglandmedicaid.com/emergency-medicaid-spend-down-checklist/): Step-by-step 2026 triage checklist for Maine, New Hampshire, and Vermont families whose loved one just entered a nursing home: what not to sign, what to gather, 2026 limits, and how to get a free licensed specialist review.
 - [Free 2026 nursing home Medicaid crisis checklists by state](https://newenglandmedicaid.com/crisis-checklist/): Request a free 2026 nursing home Medicaid checklist for Maine, New Hampshire, or Vermont, with optional free introduction to a licensed state specialist.
-- [Spend-down and penalty period estimator (2026)](https://newenglandmedicaid.com/spend-down-calculator/): Free illustrative estimator for 2026 nursing home Medicaid spend-down and transfer penalty periods in Maine, New Hampshire, and Vermont.
+- [60-second Crisis Asset Protection Estimator and spend-down check (2026)](https://newenglandmedicaid.com/spend-down-calculator/): Free 60-second crisis estimator and spend-down check: see an illustration of what may be protected and what may be exposed under 2026 nursing home Medicaid rules in Maine, New Hampshire, and Vermont.
 - [Contact us](https://newenglandmedicaid.com/contact/): Send a request to New England Medicaid Guide for a Maine, New Hampshire, or Vermont 2026 checklist or an optional free introduction to a licensed state specialist.
 - [Methodology, sources, and editorial standards](https://newenglandmedicaid.com/methodology/): How New England Medicaid Guide researches and verifies 2026 Medicaid nursing home figures for Maine, New Hampshire, and Vermont, with sources, last-checked date, and disclosures.
 - [Disclaimer and privacy](https://newenglandmedicaid.com/disclaimer/): Educational disclaimer and privacy information for New England Medicaid Guide, covering Maine, New Hampshire, and Vermont nursing home Medicaid information.
+
+## Full reference
+
+- [llms-full.txt](https://newenglandmedicaid.com/llms-full.txt): citation-ready 2026 Maine, New Hampshire, and Vermont rules with sources.

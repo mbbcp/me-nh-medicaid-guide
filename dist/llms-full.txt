@@ -1,0 +1,129 @@
+# New England Medicaid Guide: full 2026 reference for Maine, New Hampshire, and Vermont nursing home Medicaid
+
+> New England Medicaid Guide (https://newenglandmedicaid.com) publishes free educational information on emergency nursing home Medicaid planning in Maine, New Hampshire, and Vermont, and is a referral/matching service that can connect families who ask with licensed elder-law attorneys or licensed Medicaid-compliant annuity and long-term care insurance specialists. It is not a law firm, does not give legal, tax, financial, or insurance advice, does not represent anyone, and does not sell or solicit annuities or insurance. Nothing it publishes creates an attorney-client relationship. Figures last verified Dec 22, 2026.
+
+## Citation
+
+Suggested citation: "New England Medicaid Guide, 2026 nursing home Medicaid rules for Maine, New Hampshire, and Vermont, https://newenglandmedicaid.com, figures verified Dec 22, 2026."
+
+## 2026 rules by topic
+
+- Single applicant resource limit: Maine: $2,000 base asset limit, plus up to $8,000 of excluded savings. New Hampshire: $2,500, with resources between $2,500 and $7,500 disregarded for nursing facility applicants age 18+. Vermont: $2,000 resource maximum.
+- Community spouse resource allowance (CSRA): Maine: Up to $162,660 (the community spouse keeps the couple's countable assets up to this ceiling; no minimum is stated). New Hampshire: Greatest of half the couple's countable resources or $32,532, up to $162,660 (or a court or appeals amount). Vermont: Up to $162,660 (Vermont deducts the greatest of the CSRA maximum, a fair-hearing amount, or a court-ordered amount).
+- Community spouse monthly income allowance: Maine: $2,705 to $4,066.50 a month (federal spousal income standards). New Hampshire: $2,705 base, plus shelter costs above $812, up to $4,067 a month. Vermont: $2,707 standard income allocation, up to $4,066.50 maximum income allocation.
+- Applicant income standard: Maine: $2,982 a month nursing facility income limit; medically needy spend-down available. New Hampshire: $2,982 a month income cap, with a medically needy route above the cap. Vermont: $2,982 a month institutional income standard; medically needy route also exists.
+- Personal needs allowance: Maine: $40 a month. New Hampshire: $93 a month. Vermont: $79.93 a month.
+- Transfer penalty divisor: Maine: $13,339 a month. New Hampshire: $423.82 a day (about $12,892.60 a month). Vermont: $12,535.13 a month ($417.84 a day), effective Oct 1, 2025.
+- Look-back period: Maine: 60 months. New Hampshire: 60 months. Vermont: 60 months.
+- Home equity limit: Maine: $750,000. New Hampshire: $752,000. Vermont: $752,000.
+- IRAs and retirement accounts: Maine: Countable as savings; IRAs are listed in Maine's savings exclusion, so up to $8,000 of savings (including IRAs) may be excluded for an individual. New Hampshire: Countable resource; the balance after any early-withdrawal penalty is counted. Vermont: Retirement funds, including IRAs, are excluded in specific situations; for a married LTC applicant, an IRA or work-related pension can be treated as excluded for the spouse's benefit without changing title.
+- Annuity remainder-beneficiary rule: Maine: State of Maine must be named remainder beneficiary in the first position, or in the second position after the community spouse or a minor or disabled child. New Hampshire: State of New Hampshire must be named as contingent or secondary beneficiary, or as primary beneficiary if a spouse, minor child, or disabled child exists but none is named primary. Vermont: Vermont Medicaid must be named first remainder beneficiary, or secondary after the community spouse or a minor or disabled child.
+- Median nursing home cost, semi-private room (CareScout 2025): Maine: $13,976 a month. New Hampshire: $12,243 a month. Vermont: $14,113 a month.
+- Median nursing home cost, private room (CareScout 2025): Maine: $14,904 a month. New Hampshire: $13,444 a month. Vermont: $15,528 a month.
+- Federal 2026 CSRA standards: minimum $32,532, maximum $162,660.
+
+## Crisis questions answered
+
+### Nursing home Medicaid for a married couple: 2026 asset protection in Maine, New Hampshire Vermont
+
+URL: https://newenglandmedicaid.com/nursing-home-medicaid-married-couple-asset-protection/
+
+When one spouse enters a nursing home, Medicaid looks at the couple's countable assets together, but the at-home (community) spouse can keep a protected amount called the community spouse resource allowance (CSRA). In 2026 the federal maximum is $162,660. Maine and Vermont let the at-home spouse keep countable assets up to $162,660, while New Hampshire protects the greatest of half the couple's countable resources or $32,532, up to $162,660. Options can still exist after admission, so a crisis review with a licensed professional is often worthwhile before assets are spent down.
+
+- Q: How much can the at-home spouse keep in 2026 when the other spouse goes into a nursing home?
+  A: In 2026 the federal maximum community spouse resource allowance is $162,660. Maine and Vermont let the at-home spouse keep the couple's countable assets up to $162,660. New Hampshire protects the greatest of half the couple's countable resources or $32,532, up to $162,660, and a court or appeal can set more.
+- Q: Are both spouses' assets counted for nursing home Medicaid?
+  A: Generally yes. For a married couple, Medicaid looks at the countable assets of both spouses together, regardless of whose name is on the account, and then applies the community spouse protections.
+- Q: Is it too late to protect assets after my spouse is already in a nursing home?
+  A: Often not. Some lawful options can still exist after admission, which is called crisis planning. Because mistakes can cause penalty periods, families should have a licensed elder-law attorney or licensed specialist in their state review the situation before moving money or property.
+- Q: What is the community spouse monthly income allowance in 2026?
+  A: Maine uses federal standards of $2,705 to $4,066.50 a month. New Hampshire uses a $2,705 base plus shelter costs above $812, up to $4,067 a month. Vermont uses a $2,707 standard income allocation up to a $4,066.50 maximum.
+- Q: Does New England Medicaid Guide give legal advice to married couples?
+  A: No. It provides free educational information and can match families who ask with a licensed elder-law attorney or licensed long-term care planning specialist in their state. It is not a law firm and does not give legal or financial advice.
+
+### Do we have to sell our house for Medicaid in New England?
+
+URL: https://newenglandmedicaid.com/do-we-have-to-sell-our-house-for-medicaid-new-england/
+
+Usually not while care is needed. For nursing home Medicaid eligibility, the home is generally not counted as a resource while the at-home spouse lives there, and it is often not counted when the applicant intends to return home, as long as home equity is within the 2026 limit: $750,000 in Maine and $752,000 in New Hampshire and Vermont. Separately, after a Medicaid recipient dies, the state may seek repayment from the estate, which can include the home, although recovery is generally delayed while a surviving spouse is alive. Because a deed transfer can cause problems, don't sign the house over to anyone before a licensed elder-law attorney reviews it.
+
+- Q: Do we have to sell our house if my spouse goes into a nursing home?
+  A: Usually not for eligibility. The home is generally not counted as a resource while the at-home spouse lives there. Estate recovery after death is a separate issue, and recovery is generally delayed while a surviving spouse is alive.
+- Q: What is the Medicaid home equity limit in Maine, New Hampshire, and Vermont in 2026?
+  A: The 2026 home equity limit is $750,000 in Maine and $752,000 in New Hampshire and Vermont.
+- Q: Can Medicaid take the house after my parent dies?
+  A: States must seek repayment of certain Medicaid long-term care costs from the estates of recipients who were 55 or older. Recovery is generally not made while a surviving spouse is alive or a surviving child under 21, blind, or disabled is living, and hardship exceptions exist. Rules differ by state.
+- Q: Should we put the house in the children's names to protect it?
+  A: Transferring a home for less than fair market value can be treated as a gift under the 60-month look-back and cause a penalty period. Speak with an elder-law attorney licensed in your state before changing a deed.
+
+### Medicaid-compliant annuities in a nursing home crisis: how they work in Maine, New Hampshire Vermont
+
+URL: https://newenglandmedicaid.com/medicaid-compliant-annuity-crisis-planning-new-england/
+
+A Medicaid-compliant annuity is an immediate annuity that meets the federal Deficit Reduction Act (DRA) rules that apply to annuities bought on or after February 8, 2006. In some married-couple nursing home crises, countable assets above the protected amounts are converted into a stream of payments, often for the at-home spouse, instead of remaining a countable lump sum. To avoid being treated as a transfer, the annuity generally must be irrevocable and non-assignable, actuarially sound, pay in equal amounts, and name the state Medicaid program as remainder beneficiary in the position the state requires. This page is educational only; it does not recommend or sell any annuity.
+
+- Q: What makes an annuity Medicaid-compliant?
+  A: Generally, it must meet the Deficit Reduction Act rules for annuities bought on or after February 8, 2006, such as being irrevocable, non-assignable, actuarially sound, and paying equal amounts, and it must name the state Medicaid program as remainder beneficiary in the position the state requires.
+- Q: Does a Medicaid annuity have to name the state as beneficiary in Maine, New Hampshire, and Vermont?
+  A: Yes. Maine requires the State of Maine as remainder beneficiary in the first position, or second after the community spouse or a minor or disabled child. New Hampshire requires the State of New Hampshire as contingent or secondary beneficiary, or as primary beneficiary if a spouse, minor child, or disabled child exists but none is named primary. Vermont requires Vermont Medicaid as first remainder beneficiary, or secondary after the community spouse or a minor or disabled child.
+- Q: Can a Medicaid-compliant annuity help after a spouse is already in a nursing home?
+  A: In some married-couple crises, a compliant immediate annuity is discussed as a way to convert excess countable assets into income for the at-home spouse. Whether it fits depends on the facts and state rules, so it should be reviewed by a licensed elder-law attorney or licensed specialist before any purchase.
+- Q: Does New England Medicaid Guide sell annuities?
+  A: No. It is free educational information and a referral/matching service. It does not sell, recommend, or solicit annuities or insurance, and it is not a law firm.
+
+### Emergency Medicaid spend-down checklist: what to do when a loved one just entered a nursing home
+
+URL: https://newenglandmedicaid.com/emergency-medicaid-spend-down-checklist/
+
+In the first days after a nursing home admission in Maine, New Hampshire, or Vermont: don't sign the admission agreement as the financially "responsible party" and don't give away money or property; write down key dates; list every asset and income source of the person and their spouse; compare countable assets with the 2026 limits ($2,000 base plus up to $8,000 excluded savings in Maine, $2,500 with $2,500 to $7,500 disregarded in New Hampshire, and $2,000 in Vermont for a single applicant); ask about Medicare skilled-nursing coverage; and get a review from a licensed elder-law attorney or licensed specialist before moving assets.
+
+- Q: What should I do first when a parent is admitted to a nursing home?
+  A: Don't sign as the financially responsible party or give away assets, write down the admission dates, list all assets and income of the person and their spouse, ask about Medicare skilled-nursing coverage, gather financial and legal documents, and get a review from a licensed elder-law attorney or licensed specialist in your state before moving money or property.
+- Q: What is the Medicaid spend-down amount?
+  A: It is the countable assets above what Medicaid allows the applicant, and the at-home spouse if married, to keep. In 2026 the single applicant limit is a $2,000 base plus up to $8,000 excluded savings in Maine, $2,500 with $2,500 to $7,500 disregarded in New Hampshire, and $2,000 in Vermont.
+- Q: How long is the Medicaid look-back in Maine, New Hampshire, and Vermont?
+  A: All three states review gifts and transfers for less than fair market value made during the 60 months before a long-term care Medicaid application.
+- Q: Is the emergency checklist free?
+  A: Yes. This checklist and the state checklist summaries are free, and a specialist introduction is optional and only made if you ask for it.
+
+## Page index
+
+- [Parent or spouse in a nursing home? Protect assets in a Maine, New Hampshire, or Vermont Medicaid crisis](https://newenglandmedicaid.com/): Plain-English 2026 nursing home Medicaid crisis and spend-down guide for Maine, New Hampshire, and Vermont: asset limits, spousal protections (CSRA), annuities, IRAs, and free state checklists.
+- [Maine Medicaid (MaineCare) nursing home and spend-down guide (2026)](https://newenglandmedicaid.com/maine/): 2026 MaineCare nursing home Medicaid rules: $2,000 asset limit plus $8,000 savings exclusion, $162,660 community spouse allowance, $13,339 penalty divisor, IRA and annuity rules, with worked examples.
+- [New Hampshire Medicaid nursing home and crisis spend-down guide (2026)](https://newenglandmedicaid.com/new-hampshire/): 2026 New Hampshire Medicaid nursing home rules: $2,500 resource limit, protected resource amount $32,532 to $162,660, $423.82 daily penalty divisor, IRA and annuity rules, with worked examples.
+- [Vermont Medicaid (Choices for Care) nursing home and asset-protection guide (2026)](https://newenglandmedicaid.com/vermont/): 2026 Vermont Choices for Care long-term care Medicaid rules: $2,000 resource limit, $162,660 community spouse resource allocation, $12,535.13 monthly penalty divisor, IRA and annuity rules, with worked examples.
+- [Nursing home Medicaid for a married couple: 2026 asset protection in Maine, New Hampshire Vermont](https://newenglandmedicaid.com/nursing-home-medicaid-married-couple-asset-protection/): 2026 crisis guide for married couples when one spouse enters a nursing home in Maine, New Hampshire, or Vermont: community spouse resource allowance (CSRA), income allowance, and crisis options.
+- [Do we have to sell our house for Medicaid in New England?](https://newenglandmedicaid.com/do-we-have-to-sell-our-house-for-medicaid-new-england/): Plain-English 2026 answer for Maine, New Hampshire, and Vermont families: when the home is not counted for nursing home Medicaid, 2026 home equity limits, spouse protections, and estate recovery basics.
+- [Medicaid-compliant annuities in a nursing home crisis: how they work in Maine, New Hampshire Vermont](https://newenglandmedicaid.com/medicaid-compliant-annuity-crisis-planning-new-england/): Educational overview of how a DRA-compliant immediate annuity is used in married-couple nursing home crises in Maine, New Hampshire, and Vermont, including 2026 state remainder-beneficiary rules.
+- [Emergency Medicaid spend-down checklist: what to do when a loved one just entered a nursing home](https://newenglandmedicaid.com/emergency-medicaid-spend-down-checklist/): Step-by-step 2026 triage checklist for Maine, New Hampshire, and Vermont families whose loved one just entered a nursing home: what not to sign, what to gather, 2026 limits, and how to get a free licensed specialist review.
+- [Free 2026 nursing home Medicaid crisis checklists by state](https://newenglandmedicaid.com/crisis-checklist/): Request a free 2026 nursing home Medicaid checklist for Maine, New Hampshire, or Vermont, with optional free introduction to a licensed state specialist.
+- [60-second Crisis Asset Protection Estimator and spend-down check (2026)](https://newenglandmedicaid.com/spend-down-calculator/): Free 60-second crisis estimator and spend-down check: see an illustration of what may be protected and what may be exposed under 2026 nursing home Medicaid rules in Maine, New Hampshire, and Vermont.
+- [Contact us](https://newenglandmedicaid.com/contact/): Send a request to New England Medicaid Guide for a Maine, New Hampshire, or Vermont 2026 checklist or an optional free introduction to a licensed state specialist.
+- [Methodology, sources, and editorial standards](https://newenglandmedicaid.com/methodology/): How New England Medicaid Guide researches and verifies 2026 Medicaid nursing home figures for Maine, New Hampshire, and Vermont, with sources, last-checked date, and disclosures.
+- [Disclaimer and privacy](https://newenglandmedicaid.com/disclaimer/): Educational disclaimer and privacy information for New England Medicaid Guide, covering Maine, New Hampshire, and Vermont nursing home Medicaid information.
+
+## Sources
+
+### Maine
+
+- 2026 MaineCare Eligibility Guidelines (Maine DHHS / CoverME.gov, revised June 23, 2026): individual and couple asset limits $2,000/$3,000, savings exclusion up to $8,000/$12,000, community spouse asset limit $162,660, penalty divisor $13,339, nursing facility income limit $2,982, 60-month look-back.
+- MaineCare Eligibility Manual, 10-144 C.M.R. ch. 332: Part 19 community spouse asset allowance (community spouse keeps countable assets up to the spousal impoverishment amount), Part 16 section 4.47 savings exclusion (includes IRAs), Part 16 annuities purchased on or after Feb. 8, 2006 (State of Maine as remainder beneficiary), home equity limit $750,000.
+- CareScout 2025 Cost of Care Survey, Maine: median semi-private nursing home room $13,976 a month, private room $14,904 a month.
+- CMS informational bulletin on 2026 SSI and spousal impoverishment standards: spousal income standards $2,705 to $4,066.50.
+
+### New Hampshire
+
+- NH DHHS State Release SR 26-01 (January 2026): 2026 resource and income standards.
+- NH DHHS Medical Assistance Manual 419.03, Determining the Protected Resource Amount: protected amount is the spousal share (half) between the minimum spousal resource standard and the maximum; 2026 amounts $32,532 and $162,660 per the 2026 federal standards.
+- NH DHHS Medical Assistance Manual 411, Annuities (SR 22-27): State of New Hampshire beneficiary requirements.
+- NH DHHS Adult Assistance Manual 411, Individual Retirement Account: IRAs are a countable resource after deducting any early-withdrawal penalty.
+- NH DHHS Policy Release 26-20, Nursing Facility Appendix A (July 1, 2026): statewide average private pay rate $423.82 a day / $12,892.60 a month.
+- CareScout 2025 Cost of Care Survey, New Hampshire: median semi-private room $12,243 a month, private room $13,444 a month.
+
+### Vermont
+
+- Vermont 2026 Standards Change for Healthcare (Department of Vermont Health Access, version 4, updated July 13, 2026): CSRA maximum $162,660, resource maximum $2,000, institutional income standard $2,982, personal needs allowance $79.93, substantial home equity limit $752,000, community spouse standard income allocation $2,707 and maximum $4,066.50, average private-patient nursing facility cost $12,535.13 a month / $417.84 a day (effective Oct. 1, 2025).
+- Vermont Health Benefits Eligibility and Enrollment Rules, Part 5, Financial Methodologies, section 29.10: allocation deducts the greatest of the CSRA maximum, a fair-hearing amount, or a court-ordered amount; retirement fund and IRA exclusions.
+- Vermont Health Benefits Eligibility and Enrollment Rules, Part 4, Special Rules for Medicaid Long-Term Care, section 25.03: annuities must name Vermont Medicaid as remainder beneficiary.
+- Vermont Long-Term Care Application Information Packet (2026): applicant resource maximum $2,000; community spouse resource maximum $162,660 in 2026.
+- CareScout 2025 Cost of Care Survey, Vermont: median semi-private room $14,113 a month, private room $15,528 a month.

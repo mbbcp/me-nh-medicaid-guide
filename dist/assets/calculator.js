@@ -122,7 +122,7 @@
       rows.forEach(function (row) { html += "<dt>" + row[0] + "</dt><dd>" + row[1] + "</dd>"; });
       html += "</dl><ul class=\"note\">" + r.notes.map(function (n) { return "<li>" + n + "</li>"; }).join("") + "</ul>";
       html += "<p class=\"note\"><strong>This is an educational estimate, not an eligibility determination or legal advice.</strong> Actual results depend on exempt assets, the snapshot date, income allocation, and agency decisions.</p>";
-      html += "<div class=\"cta-row\"><a class=\"btn btn-primary\" href=\"" + (window.NNEMG_ROOT || "") + "contact/?state=" + r.state + "#inquiry\">Ask about a licensed planner introduction</a><a class=\"btn btn-secondary\" href=\"" + (window.NNEMG_ROOT || "") + "crisis-checklist/\">Get a free state checklist</a></div>";
+      html += "<div class=\"cta-row\"><a class=\"btn btn-primary\" href=\"#specialist-review\">Request a free licensed specialist review</a><a class=\"btn btn-secondary\" href=\"" + (window.NNEMG_ROOT || "") + "emergency-medicaid-spend-down-checklist/\">Emergency spend-down checklist</a></div>";
       results.innerHTML = html;
       results.hidden = false;
       results.setAttribute("tabindex", "-1");

@@ -81,7 +81,7 @@ textarea{min-height:7rem;resize:vertical}
 .site-footer ul{list-style:none;padding:0;margin:0}
 .site-footer li{margin:.25rem 0}
 .footer-grid{display:grid;gap:1.5rem}
-@media(min-width:720px){.footer-grid{grid-template-columns:2fr 1fr 1fr}}
+@media(min-width:720px){.footer-grid{grid-template-columns:1.6fr 1fr 1fr 1.4fr}}
 .footer-disclaimer{border-top:1px solid #33505c;margin-top:1.8rem;padding-top:1.2rem;font-size:.95rem;color:#c3d0d6}
 .footer-disclaimer p{max-width:90ch}
 .sources{font-size:1rem;color:var(--muted)}

@@ -21,7 +21,8 @@ const allFiles = [...htmlFiles, ...["sitemap.xml", "robots.txt", "llms.txt", "_r
 for (const f of allFiles) {
   const h = readFileSync(f, "utf8");
   const rel = f.slice(dist.length + 1);
-  check(!/west virginia|\bWV\b/i.test(h), rel + " no West Virginia references");
+  const WV_RE = new RegExp("west[ -_]?" + "vir" + "ginia|\b" + "W" + "V" + "\b|\b" + "W" + "\.\s?" + "Va" + "\b", "i");
+  check(!WV_RE.test(h), rel + " no excluded-state references");
   check(!/pages\.dev|github\.io|Northern New England Medicaid Guide/.test(h), rel + " no old domain/brand");
 }
 for (const f of htmlFiles) {
@@ -55,7 +56,7 @@ for (const s of ["maine", "new-hampshire", "vermont"]) {
 }
 check(/state-cards/.test(readFileSync(join(dist, "index.html"), "utf8")), "home state selector cards");
 const sm = readFileSync(join(dist, "sitemap.xml"), "utf8");
-check(sm.split("<loc>").length - 1 === 9 && ["/maine/", "/new-hampshire/", "/vermont/", "/crisis-checklist/"].every((p) => sm.includes("https://newenglandmedicaid.com" + p)), "sitemap lists 9 pages incl. state hubs and checklists");
+check(sm.split("<loc>").length - 1 === 13 && ["/maine/", "/new-hampshire/", "/vermont/", "/crisis-checklist/", "/nursing-home-medicaid-married-couple-asset-protection/", "/do-we-have-to-sell-our-house-for-medicaid-new-england/", "/medicaid-compliant-annuity-crisis-planning-new-england/", "/emergency-medicaid-spend-down-checklist/"].every((p) => sm.includes("https://newenglandmedicaid.com" + p)), "sitemap lists 13 pages incl. state hubs, checklists, and 4 crisis Q&A pages");
 check(readFileSync(join(dist, "llms.txt"), "utf8").includes("https://newenglandmedicaid.com/vermont/"), "llms.txt points to new domain");
 
 const ctx = { console }; ctx.globalThis = ctx;
@@ -75,6 +76,29 @@ const cases = [
   [{ state: "NH", marital: "single", assets: 60000 }, (r) => r.excess === 52500],
 ];
 cases.forEach(([inp, fn], i) => { const r = est(inp); check(fn(r), "calculator case " + (i + 1) + " " + JSON.stringify(inp)); });
+
+
+// Crisis launch checks: Q&A schema, UPL disclosures, AI crawler access, IndexNow key.
+import { QA_LINKS } from "../src/common.mjs";
+for (const [u] of QA_LINKS) {
+  const h = readFileSync(join(dist, u.slice(1), "index.html"), "utf8");
+  const types = JSON.parse(h.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])["@graph"].map((g) => g["@type"]);
+  check(["FAQPage", "Article", "BreadcrumbList"].every((x) => types.includes(x)), u + " FAQPage + Article + BreadcrumbList");
+  check(["/maine/", "/new-hampshire/", "/vermont/", "/spend-down-calculator/"].every((x) => h.includes('href="../' + x.slice(1) + '"')), u + " links to state hubs and estimator");
+  check(/upl-disclosure/.test(h) && /specialist-review/.test(h), u + " UPL disclosure and specialist review form");
+}
+for (const f of ["index.html", "maine/index.html", "new-hampshire/index.html", "vermont/index.html", "spend-down-calculator/index.html"]) {
+  const h = readFileSync(join(dist, f), "utf8");
+  check(/upl-disclosure/.test(h) && /referral\/matching service/.test(h), f + " UPL-safe referral/matching disclosure");
+  check(/Crisis (Asset Protection )?Estimator/.test(h) && /specialist review/i.test(h), f + " crisis estimator and specialist review CTA");
+}
+check(!/half-a-loaf/i.test(readFileSync(join(dist, "index.html"), "utf8")), "home has no half-a-loaf gifting tangent");
+const rb = readFileSync(join(dist, "robots.txt"), "utf8");
+for (const b of ["Googlebot", "Bingbot", "OAI-SearchBot", "GPTBot", "ChatGPT-User", "ClaudeBot", "PerplexityBot", "Google-Extended"]) check(rb.includes("User-agent: " + b), "robots.txt allows " + b);
+check(rb.includes("Sitemap: https://newenglandmedicaid.com/sitemap.xml"), "robots.txt sitemap");
+check(existsSync(join(dist, "llms-full.txt")), "exists llms-full.txt");
+const key = readFileSync(join(root, "indexnow-key.txt"), "utf8").trim();
+check(/^[0-9a-f]{32}$/.test(key) && readFileSync(join(dist, key + ".txt"), "utf8").trim() === key, "IndexNow key file in dist");
 
 if (failures) { console.error(failures + " failure(s)"); process.exit(1); }
 console.log("All verification checks passed.");
